@@ -19,6 +19,15 @@ The application operates under a GNU/Linux operating system, it provides the nee
 
 * **Pedagocial.** The pedagogical documents are based on hand annotated pdf documents (with a stylus) and **dynamic knowledge model** objects plugged-in when needed. These learning materials are organized in topics and binders. The plugged models are retrieved from existing libraries of scripts, used as is or edited by the user with the Smalltalk programming language. 
 
+A few demonstrations of the features:
+
+* [The virtual binder](https://mamot.fr/@drgeo/113747392511892272)
+* [Geometric tools](https://mamot.fr/@drgeo/115255434292314969)
+* [AI assisted creation of a timeline of historical events](https://mamot.fr/@drgeo/115400315017925601)
+* [Annotating a model](https://mamot.fr/@drgeo/115355186936728652)
+* [Additional demonstrations](https://mamot.fr/@drgeo/tagged/Dybo)
+
+
 ### Hardware
 The Dybo hardware overall look is a digital analogy of a 210x297 (mm) textbook -- roughly a 14.3 inches display -- designed for longevity with the following features:
 * handwriting on one or two of its screens, may be one e-ink screen and one color screen
