@@ -37,17 +37,16 @@ The Dybo hardware overall look is a digital analogy of a 210x297 (mm) textbook -
 
 The interim Dybo will have a different settings. Its purpose is to explore the concept with prototypes build with off-the-shell components.
 
-## Why it's open and free?
-Dybo is a free software and hardware project, this makes it easier to adapt to
-local needs: freedom to modify, to update, to repair and to assemble.
+## Why it shoud be open and free?
+Dybo aim is to be a free software and hardware project, this makes it easier to adapt to local needs: freedom to modify, to update, to repair and to assemble.
 
 Administrating a fleet of free software systems proved to be easier by avoiding undocumented features often found in proprietary systems. There are no such things as shadowed area in free software and hardware.
 
 Being a free project, it eases the collaboration with individuals, groups, institutions, corporations without the fear of the project being privatized. Each participant contributes in respect to its own interests.
 
-While it is both a software and hardware project, the DyboApp software could be installed on your own device, preferably a GNU/Linux system to enjoy all its  features.
+While it is both a software and hardware project, the DyboApp software can be installed on your own device, preferably a GNU/Linux system to enjoy all its features.
 
-We encourage people with different type of experience to join this exciting and versatile project where you can gain tremendous experiences. 
+We encourage people with different type of experience to explore this exciting and versatile project where you can gain tremendous experiences. 
 
 **Educators and learners** to test and to bring pedagogical feedback on the design. **Teachers** experience is invaluable in the design of pedagogical contents in the form of digital courses and ideas of dynamic knowledge models.
 
