@@ -1,77 +1,72 @@
-# Dybo, _the cash register of education_
+# Dybo, dedicated, open hardware and software for education
 
 A **Dy**namic **bo**ok for education
 
 ## Why Dybo?
-At present time, in the XXIe centuries, students and teachers are still mostly operating on an analog paper-pen base environment, mainly because of the ubiquitous nature of this setting. It results in heavy and some time huge bags for the learners, particularly the younger ones at secondary I. When digital environments are used it is most of the time cumbersome, fragmented, non ubiquitous, lacking interactivity, closed source with few liberties to extend the system, with non dedicated hardware and few added value for the local economy.
+Even in the 21st century, students and teachers still rely primarily on paper-and-pen environments, largely because of their ubiquity and immediate availability. While familiar, this setup contributes to heavy school bags, particularly in lower secondary education (*Secondary I*). Where digital tools are introduced, they are often cumbersome, fragmented, non-ubiquitous, or lacking interactivity, and frequently rely on closed-source software, generic hardware, and little local economic return.
 
-The Dybo project takes both a software and hardware approaches to bring efficiency to teachers and students to manage their job of teaching and learning. We want the same efficiency observed in other sectors of the economy where the digital transition brought important benefits for efficiency and agility.
+The Dybo project combines dedicated software and hardware to bring practical efficiency, clarity, and agility to everyday teaching and learning, similar to how specialized digital tools have improved operations in other sectors.
 
-To emphasis the importance of both dedicated software and hardware carefully designed to improve the teaching and learning experiences of educators and learners, we like to use the analogy of the cash register, a streamlined computer designed for efficiency within a restricted context.
+Rather than adapting a generic computer to every task, Dybo focuses on a streamlined, purpose-built environment designed specifically for educational workflows, reliability, and ease of use.
 
 ## Key features
 ### Software
-The Dybo application -- DyboApp -- provides both business[[1]](#footnotes) and pedagogical means to improve the user experience of learning and teaching. Putting out anxiety from the persons improves their wellness and ability to conduct tasks. The Dybo application is developed in Smalltalk, it ensures rapid prototyping, agile development, portability to different hardware architecture, step-by-step control by the user.
+The Dybo application -- **DyboApp** -- supports both daily workflow organization and pedagogical work to reduce friction and anxiety for users, helping teachers and students focus on core tasks. Built in Smalltalk, DyboApp enables rapid prototyping, agile iteration, portability across hardware architectures, and transparent, step-by-step control by the user.
 
-The application operates under a GNU/Linux operating system, it provides the needed third-party supports.
+DyboApp runs on GNU/Linux, leveraging established open-source system components and third-party support.
 
-* **Business.** This software layer is the main gate for the teachers and students to interact with the system. Its features are interconnected to maximize user comfort and to save time. It anticipates the user needs depending on the location in time and space: home, school, class, with which collaborators.
+* **Workflow & Context**[[1]](#footnotes)**.** This layer acts as the primary workspace for teachers and students. Its interconnected tools save time and adapt to the user's context/location (home, school, classroom), schedule, and collaborators.
+* **Pedagogical.** Learning materials combine stylus-annotated PDF documents with **dynamic knowledge model** objects inserted when needed. Content is organized into topics and binders, and embedded models can come from existing script libraries, be used as-is, or be tailored by the user in Smalltalk.
 
-* **Pedagocial.** The pedagogical documents are based on hand annotated pdf documents (with a stylus) and **dynamic knowledge model** objects plugged-in when needed. These learning materials are organized in topics and binders. The plugged models are retrieved from existing libraries of scripts, used as is or edited by the user with the Smalltalk programming language. 
-
-A few demonstrations of the features:
+Selected feature demonstrations:
 
 * [The virtual binder](https://mamot.fr/@drgeo/113747392511892272)
 * [Geometric tools](https://mamot.fr/@drgeo/115255434292314969)
-* [AI assisted creation of a timeline of historical events](https://mamot.fr/@drgeo/115400315017925601)
+* [AI-assisted creation of a timeline of historical events](https://mamot.fr/@drgeo/115400315017925601)
 * [Annotating a model](https://mamot.fr/@drgeo/115355186936728652)
 * [Additional demonstrations](https://mamot.fr/@drgeo/tagged/Dybo)
 
-
 ### Hardware
-The Dybo hardware overall look is a digital analogy of a 210x297 (mm) textbook -- roughly a 14.3 inches display -- designed for longevity with the following features:
-* handwriting on one or two of its screens, may be one e-ink screen and one color screen
-* RISC V or ARM architectures
+Dybo's target form factor mirrors a 210 × 297 mm textbook—roughly a 14.3-inch display, engineered for longevity and maintainability:
+* Stylus handwriting on one or two displays (for instance, combining an e-ink screen and a color screen)
+* RISC-V or ARM architectures
 * Cylindrical battery cells
-* Easy to repair
+* Modular, easy-to-repair construction
 
-The interim Dybo will have a different settings. Its purpose is to explore the concept with prototypes build with off-the-shell components.
+An **interim Dybo** hardware setup will first validate the concept using prototypes built from off-the-shelf components.
 
-## Why it shoud be open and free?
-Dybo aim is to be a free software and hardware project, this makes it easier to adapt to local needs: freedom to modify, to update, to repair and to assemble.
+## Why open and free?
+Dybo is designed as a free and open hardware and software project so communities and institutions can adapt, inspect, update, repair, and assemble systems according to local needs.
 
-Administrating a fleet of free software systems proved to be easier by avoiding undocumented features often found in proprietary systems. There are no such things as shadowed area in free software and hardware.
+Managing fleets of open systems is also more predictable over time, avoiding undocumented behaviors and hidden constraints often found in proprietary stacks. Openness further supports collaboration across individuals, schools, public institutions, and companies without the risk of unilateral privatization, allowing each contributor to participate in alignment with its own mission.
 
-Being a free project, it eases the collaboration with individuals, groups, institutions, corporations without the fear of the project being privatized. Each participant contributes in respect to its own interests.
+While Dybo spans both hardware and software, **DyboApp** can already be run on existing hardware—ideally GNU/Linux—to explore and evaluate its capabilities.
 
-While it is both a software and hardware project, the DyboApp software can be installed on your own device, preferably a GNU/Linux system to enjoy all its features.
+We welcome contributors with complementary expertise:
 
-We encourage people with different type of experience to explore this exciting and versatile project where you can gain tremendous experiences. 
+* **Educators and learners**, to test workflows in real settings and provide pedagogical feedback. **Teachers** play a key role in shaping digital course materials and dynamic knowledge models.
+* **Software, OS, and hardware specialists**, to advance agile Smalltalk development[[2]](#footnotes), GNU/Linux system integration and fleet administration, and off-the-shelf prototyping for the interim Dybo.
 
-**Educators and learners** to test and to bring pedagogical feedback on the design. **Teachers** experience is invaluable in the design of pedagogical contents in the form of digital courses and ideas of dynamic knowledge models.
+[Read our documentation](https://github.com/Dynamic-Book/doc) and explore the [Dybo GitHub organization repositories](https://github.com/orgs/Dynamic-Book/repositories) to learn more.
 
-We welcome **developers** in agile software development[[2]](#footnotes), GNU/Linux system development and administration and **hardware specialists** to design and to prototype the interim Dybo. [Read our doc](https://github.com/Dynamic-Book/doc) for more information.
+## Community and governance
+Dybo is built by contributors committed to open hardware, open software, and practical empowerment in education. Using Smalltalk as a development environment supports agile design for both end-user applications and dynamic knowledge models.
 
-Visit our [Dybo GitHub organisation's repositories](https://github.com/orgs/Dynamic-Book/repositories).
+Our development approach[[3]](#footnotes) keeps tools learnable, inspectable, modifiable, and script-driven, giving users real agency over their digital working environment.
 
-## Community
-The Dybo project is build with enthusiastic persons for whom the values of free software and hardware are central. We cherish agile development thanks to our Smalltalk development system. With this system we explore new way to design both end-user applications and dynamic knowledge models for the educators and the learners. 
+## Iterative development roadmap
 
-Moreover, our development models[[3]](#footnotes) make these end-user software learnable, modifiable and driven by script. We truly believe in empowering the end-user by providing the appropriate environment and tools.
+Development and field validation follow an overlapping, iterative sequence designed to de-risk technical and pedagogical choices step by step:
 
-## Development schedule
+* Develop the initial DyboApp prototype
+* Run small-scale classroom trials with 1–2 teachers and iterate on DyboApp
+* Build an interim Dybo prototype using off-the-shelf hardware
+* Develop the dedicated Dybo operating system layer
+* Expand classroom testing of DyboApp with roughly ten teachers and iterate
+* Test the Dybo hardware/software prototype with 1–2 teachers and iterate on both layers
+* Conduct a full-classroom pilot (around 30 students and teachers) combining hardware and software
 
-A mere schedule to develop and to test iteratively, in chronological order, with overlaps.
-
-* Develop the DyboApp prototype
-* Test DyboApp in school and iterate with the development (1 or 2 users, teachers)
-* Develop Dybo prototype with existing hardware
-* Develop Dybo operating system
-* Test DyboApp in school and iterate with the development (tenth of users, teachers)
-* Test Dybo hardware in school and iterate on the hardware and software (1 or 2 users, teachers)
-* Test Dybo hardware and software with one classroom (30 users, students and teachers)
-
-##### Footnotes 
-[1] Old English bisignis ‘anxiety’ (see busy, -ness); the sense ‘state of being busy’ was used from Middle English down to the 18th century.<br/>
-[2] Smalltalk is by essence an agile language and development environment.<br/>
-[3] Smalltalk and free software<br/>
+##### Footnotes
+[1] From Old English *bisignis* ('anxiety', related to *busy*), historically denoting an active occupation or state of being engaged in work.<br/>
+[2] Smalltalk is inherently an agile programming language and live development environment.<br/>
+[3] Grounded in Smalltalk and free/open software principles.
